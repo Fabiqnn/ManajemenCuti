@@ -73,7 +73,6 @@ Proyek ini menggunakan dua tabel utama:
    php artisan migrate:fresh --seed
    php artisan storage:link
    ```
-   *Catatan: Perintah `--seed` di atas akan otomatis mengisikan data default:*
    * **Admin**: `admin@cuti.com` / password: `password`
    * **Employee**: `budi@cuti.com` / password: `password` (jatah cuti: 12)
 
@@ -87,5 +86,4 @@ Proyek ini menggunakan dua tabel utama:
 
 ## Dokumentasi API (Postman)
 
-Tautan Dokumentasi Postman Resmi (Published Link): **[MASUKKAN_TAUTAN_PUBLISH_POSTMAN_ANDA_DISINI]**
-*(Silakan lihat panduan cara generate tautan Postman di bawah).*
+Tautan Dokumentasi Postman Resmi (Published Link): **[https://documenter.getpostman.com/view/44477719/2sBXwqqVVj]**
